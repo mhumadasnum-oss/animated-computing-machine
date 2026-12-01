@@ -1,2 +1,2 @@
 # animated-computing-machine
-ADM-MD-Halal-Master-Ecosystem29
+ADM-Aik father of malti ai mode's-Halal-Master-malti sectoral Ecosystem29
